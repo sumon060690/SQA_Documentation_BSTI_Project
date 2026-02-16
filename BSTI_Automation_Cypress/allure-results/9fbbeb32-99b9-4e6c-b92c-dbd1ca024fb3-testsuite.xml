@@ -1,0 +1,49 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768460643510' stop='1768460683808'>
+    <name>BSTI Sign Up - Invalid Mobile Number Validation</name>
+    <title>BSTI Sign Up - Invalid Mobile Number Validation</title>
+    <test-cases>
+        <test-case start='1768460643510' status='failed' stop='1768460658715'>
+            <name>Mobile number should not accept letters or special characters</name>
+            <title>Mobile number should not accept letters or special characters</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: expected '0178abc@#' to match /^[0-9]*$/</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: expected '0178abc@#' to match /^[0-9]*$/
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/sign_up_invalid_pn.cy.js:28:9)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1768460658779' status='passed' stop='1768460666170'>
+            <name>Mobile number should not allow less than 10 digits</name>
+            <title>Mobile number should not allow less than 10 digits</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1768460666203' status='passed' stop='1768460672960'>
+            <name>Mobile number should not allow more than 10 digits</name>
+            <title>Mobile number should not allow more than 10 digits</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1768460672993' status='failed' stop='1768460683776'>
+            <name>Sign Up button should remain disabled for invalid mobile number</name>
+            <title>Sign Up button should remain disabled for invalid mobile number</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: expected '&lt;button.bg-blue-500.hover:bg-blue-700.text-white.w-full.bg-fuchsia-900.text-white.py-2.rounded-md.text-lg.font-medium.hover:bg-fuchsia-800.transition>' to be 'disabled'</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: expected '&lt;button.bg-blue-500.hover:bg-blue-700.text-white.w-full.bg-fuchsia-900.text-white.py-2.rounded-md.text-lg.font-medium.hover:bg-fuchsia-800.transition>' to be 'disabled'
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/sign_up_invalid_pn.cy.js:69:9)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

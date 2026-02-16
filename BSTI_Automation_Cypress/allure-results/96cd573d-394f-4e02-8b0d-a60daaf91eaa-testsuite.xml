@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768463814524' stop='1768463855712'>
+    <name>BSTI Login Test</name>
+    <title>BSTI Login Test</title>
+    <test-cases>
+        <test-case start='1768463814524' status='passed' stop='1768463855712'>
+            <name>CM Licence application Process</name>
+            <title>CM Licence application Process</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

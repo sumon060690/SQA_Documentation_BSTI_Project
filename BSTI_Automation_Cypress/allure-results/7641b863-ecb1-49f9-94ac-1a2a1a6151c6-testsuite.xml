@@ -1,0 +1,33 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768463879352' stop='1768463921730'>
+    <name>BSTI Sign Up - Name Field Validation</name>
+    <title>BSTI Sign Up - Name Field Validation</title>
+    <test-cases>
+        <test-case start='1768463879352' status='failed' stop='1768463901988'>
+            <name>Should show error when First Name contains numbers or special characters</name>
+            <title>Should show error when First Name contains numbers or special characters</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 10000ms: Expected to find content: 'Name should contain only letters' but never did.</message>
+                <stack-trace>AssertionError: Timed out retrying after 10000ms: Expected to find content: 'Name should contain only letters' but never did.
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/invalid_name_format_input_sign_up.cy.js:33:9)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1768463902073' status='failed' stop='1768463921728'>
+            <name>Should show error when Last Name contains numbers or special characters</name>
+            <title>Should show error when Last Name contains numbers or special characters</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 10000ms: Expected to find content: 'Name should contain only letters' but never did.</message>
+                <stack-trace>AssertionError: Timed out retrying after 10000ms: Expected to find content: 'Name should contain only letters' but never did.
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/invalid_name_format_input_sign_up.cy.js:51:9)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

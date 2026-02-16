@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802501549' stop='1768802521354'>
+    <name>BSTI About Page to Home Icon Navigation &amp; Scroll Test</name>
+    <title>BSTI About Page to Home Icon Navigation &amp; Scroll Test</title>
+    <test-cases>
+        <test-case start='1768802501549' status='passed' stop='1768802521354'>
+            <name>Should navigate using Home icon and scroll down/up</name>
+            <title>Should navigate using Home icon and scroll down/up</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

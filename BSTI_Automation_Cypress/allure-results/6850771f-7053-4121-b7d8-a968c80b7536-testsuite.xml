@@ -1,0 +1,20 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768379127223' stop='1768379176565'>
+    <name>BSTI Login Test</name>
+    <title>BSTI Login Test</title>
+    <test-cases>
+        <test-case start='1768379127223' status='failed' stop='1768379176563'>
+            <name>Login with invalid email and password</name>
+            <title>Login with invalid email and password</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 30000ms: expected 'https://bsti-oauth.orangebd.com/signin?redirect=https://bsti.orangebd.com/&amp;client_id=1' to include '/citizen'</message>
+                <stack-trace>AssertionError: Timed out retrying after 30000ms: expected 'https://bsti-oauth.orangebd.com/signin?redirect=https://bsti.orangebd.com/&amp;client_id=1' to include '/citizen'
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/invalid_login.cy.js:27:27)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

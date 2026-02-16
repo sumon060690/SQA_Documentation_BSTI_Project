@@ -1,0 +1,20 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768463963227' stop='1768463981690'>
+    <name>BSTI Sign Up Navigation</name>
+    <title>BSTI Sign Up Navigation</title>
+    <test-cases>
+        <test-case start='1768463963227' status='failed' stop='1768463981664'>
+            <name>Sign Up Process with all Valid input</name>
+            <title>Sign Up Process with all Valid input</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: Expected to find content: 'Invalid mobile number' but never did.</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Invalid mobile number' but never did.
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/sign_up_inva_phn_no.cy.js:37:7)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

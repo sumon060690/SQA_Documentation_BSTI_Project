@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802611859' stop='1768802622598'>
+    <name>BSTI Website Language Switch Test</name>
+    <title>BSTI Website Language Switch Test</title>
+    <test-cases>
+        <test-case start='1768802611859' status='passed' stop='1768802622598'>
+            <name>Should switch language correctly between English and Bangla</name>
+            <title>Should switch language correctly between English and Bangla</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

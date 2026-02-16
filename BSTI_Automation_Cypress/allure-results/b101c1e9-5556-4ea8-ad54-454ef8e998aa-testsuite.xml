@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802702030' stop='1768802720983'>
+    <name>BSTI Sign Up - Existing Phone and Email</name>
+    <title>BSTI Sign Up - Existing Phone and Email</title>
+    <test-cases>
+        <test-case start='1768802702030' status='passed' stop='1768802720983'>
+            <name>Should show errors for existing phone and email</name>
+            <title>Should show errors for existing phone and email</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

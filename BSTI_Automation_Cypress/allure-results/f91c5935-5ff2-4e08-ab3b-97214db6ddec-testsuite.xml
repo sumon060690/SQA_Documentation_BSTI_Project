@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802845398' stop='1768802861900'>
+    <name>BSTI Sign Up Navigation - Last Name Empty</name>
+    <title>BSTI Sign Up Navigation - Last Name Empty</title>
+    <test-cases>
+        <test-case start='1768802845398' status='passed' stop='1768802861900'>
+            <name>Sign Up with empty Last Name should show validation</name>
+            <title>Sign Up with empty Last Name should show validation</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

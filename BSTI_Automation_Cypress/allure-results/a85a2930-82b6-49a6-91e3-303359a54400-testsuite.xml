@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802624662' stop='1768802643920'>
+    <name>BSTI About Menu and Logo Navigation Test</name>
+    <title>BSTI About Menu and Logo Navigation Test</title>
+    <test-cases>
+        <test-case start='1768802624662' status='passed' stop='1768802643920'>
+            <name>Should open About page, go home by logo and scroll down &amp; up</name>
+            <title>Should open About page, go home by logo and scroll down &amp; up</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

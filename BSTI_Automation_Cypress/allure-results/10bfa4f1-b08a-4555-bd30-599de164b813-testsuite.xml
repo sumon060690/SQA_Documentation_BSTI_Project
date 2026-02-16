@@ -1,0 +1,20 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802672744' stop='1768802700018'>
+    <name>BSTI Service Navigation URL Validation Test</name>
+    <title>BSTI Service Navigation URL Validation Test</title>
+    <test-cases>
+        <test-case start='1768802672744' status='failed' stop='1768802700014'>
+            <name>Should FAIL if Service URL does not update, PASS only when /service endpoint is present</name>
+            <title>Should FAIL if Service URL does not update, PASS only when /service endpoint is present</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: expected 'https://bsti.orangebd.com/' to equal 'https://bsti.orangebd.com/service'</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: expected 'https://bsti.orangebd.com/' to equal 'https://bsti.orangebd.com/service'
+                    at Context.eval (webpack://bsti_automation_cypress/./cypress/e2e/service_menu_url.cy.js:32:13)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

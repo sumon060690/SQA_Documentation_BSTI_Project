@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768802646225' stop='1768802670184'>
+    <name>BSTI Contact to Service Navigation and Scroll Test</name>
+    <title>BSTI Contact to Service Navigation and Scroll Test</title>
+    <test-cases>
+        <test-case start='1768802646225' status='passed' stop='1768802670183'>
+            <name>Should click Contact menu, then Service menu and scroll page</name>
+            <title>Should click Contact menu, then Service menu and scroll page</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

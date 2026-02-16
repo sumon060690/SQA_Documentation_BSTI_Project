@@ -1,0 +1,57 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1768463983527' stop='1768464020527'>
+    <name>BSTI Sign Up - Email Validation</name>
+    <title>BSTI Sign Up - Email Validation</title>
+    <test-cases>
+        <test-case start='1768463983527' status='failed' stop='1768464003356'>
+            <name>Email should not accept invalid email format</name>
+            <title>Email should not accept invalid email format</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: Expected to find content: 'Invalid email format' but never did.</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Invalid email format' but never did.
+                    at Context.eval (https://bsti.orangebd.com/__cypress/tests?p=cypress\e2e\sign_up_invalid_email_format.cy.js:139218:20)
+                    at tryCatcher (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:5636:23)
+                    at Promise.attempt.Promise.try (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3134:29)
+                    at Object.thenFn (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:139211:66)
+                    at Object.then (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:139462:21)
+                    at wrapped (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:162574:19)
+                    at &lt;unknown> (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:168543:15)
+                    at tryCatcher (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:5636:23)
+                    at Promise._settlePromiseFromHandler (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3777:31)
+                    at Promise._settlePromise (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3834:18)
+                    at Promise._settlePromiseCtx (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3871:10)
+                    at _drainQueueStep (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:876:12)
+                    at _drainQueue (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:865:9)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1768464003400' status='failed' stop='1768464020525'>
+            <name>Email should not allow spaces or missing @ symbol</name>
+            <title>Email should not allow spaces or missing @ symbol</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Timed out retrying after 4000ms: Expected to find content: 'Invalid email format' but never did.</message>
+                <stack-trace>AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Invalid email format' but never did.
+                    at Context.eval (https://bsti.orangebd.com/__cypress/tests?p=cypress\e2e\sign_up_invalid_email_format.cy.js:139240:20)
+                    at tryCatcher (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:5636:23)
+                    at Promise.attempt.Promise.try (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3134:29)
+                    at Object.thenFn (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:139211:66)
+                    at Object.then (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:139462:21)
+                    at wrapped (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:162574:19)
+                    at &lt;unknown> (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:168543:15)
+                    at tryCatcher (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:5636:23)
+                    at Promise._settlePromiseFromHandler (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3777:31)
+                    at Promise._settlePromise (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3834:18)
+                    at Promise._settlePromiseCtx (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:3871:10)
+                    at _drainQueueStep (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:876:12)
+                    at _drainQueue (https://bsti-oauth.orangebd.com/__cypress/runner/cypress_cross_origin_runner.js:865:9)</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
